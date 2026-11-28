@@ -87,6 +87,7 @@ static bool bRotationDone            = false;
 static int16_t *pAudBuffer           = NULL;
 static char text_missing_files[2048] = "";
 static bool bCDEmuStarted            = false;
+static bool bBurnDrvInitCalled       = false;
 static bool bRomdataStarting         = false;
 
 // Frameskipping v2 Support
@@ -514,10 +515,13 @@ void InpDIPSWResetDIPs (void)
 		if (bdi.nFlags == 0xFF)
 		{
 			pgi = GameInp + bdi.nInput + nDIPOffset;
-            if (pgi) {
-                pgi->Input.Constant.nConst = pgi->Input.nVal = (pgi->Input.Constant.nConst & ~bdi.nMask) | (bdi.nSetting & bdi.nMask);
-                if (pgi->Input.pVal)  *(pgi->Input.pVal) = pgi->Input.nVal;
-            }
+			if (pgi) {
+				pgi->Input.Constant.nConst = (pgi->Input.Constant.nConst & ~bdi.nMask) | (bdi.nSetting & bdi.nMask);
+				// Drivers can read their dips during BurnDrvInit, before the first InputMake
+				pgi->Input.nVal = pgi->Input.Constant.nConst;
+				if (pgi->Input.pVal)
+					*(pgi->Input.pVal) = pgi->Input.nVal;
+			}
 		}
 		i++;
 	}
@@ -2133,6 +2137,7 @@ static bool retro_load_game_common()
 {
 	const char *dir = NULL;
 	bCDEmuStarted = false;
+	bBurnDrvInitCalled = false;
 	// If save directory is defined use it, ...
 	if (environ_cb(RETRO_ENVIRONMENT_GET_SAVE_DIRECTORY, &dir) && dir) {
 		memcpy(g_save_dir, dir, sizeof(g_save_dir));
@@ -2239,20 +2244,18 @@ static bool retro_load_game_common()
 			goto end;
 		}
 
-		// If the game is a bios, let's stop here
-		if ((BurnDrvGetFlags() & BDF_BOARDROM)) {
+		// If the game is a bios, let's stop here (cd systems can be flagged as bios, they are launched with a disc)
+		if ((BurnDrvGetFlags() & BDF_BOARDROM)
+#if defined(BUILD_NEOGEO) || defined(BUILD_PCE) || defined(BUILD_MEGADRIVE)
+		 && CDEmuImage[0] == '\0'
+#endif
+		) {
 			SetUguiError(RETRO_ERROR_MESSAGES_02);
 			HandleMessage(RETRO_LOG_ERROR, "[FBNeo] Bioses aren't meant to be launched this way\n");
 			goto end;
 		}
 
 #ifdef BUILD_NEOGEO
-		if ((BurnDrvGetHardwareCode() & HARDWARE_PUBLIC_MASK) == HARDWARE_SNK_NEOCD && CDEmuImage[0] == '\0') {
-			SetUguiError(RETRO_ERROR_MESSAGES_03);
-			HandleMessage(RETRO_LOG_ERROR, "[FBNeo] You need a disc image to launch neogeo CD\n");
-			goto end;
-		}
-
 		bIsNeogeoCartGame = ((BurnDrvGetHardwareCode() & HARDWARE_PUBLIC_MASK) == HARDWARE_SNK_NEOGEO);
 #endif
 
@@ -2410,6 +2413,7 @@ static bool retro_load_game_common()
 		bSpeedLimit60hz = false;
 
 		// Initialize game driver
+		bBurnDrvInitCalled = true;
 		if(BurnDrvInit() == 0)
 			HandleMessage(RETRO_LOG_INFO, "[FBNeo] Initialized driver for %s\n", g_driver_name);
 		else
@@ -2496,7 +2500,9 @@ static bool retro_load_game_common()
 
 end:
 	if (nBurnDrvActive != ~0U) {
-		BurnDrvExit();
+		// drivers expect BurnDrvExit() to follow BurnDrvInit(), even a failed one
+		if (bBurnDrvInitCalled)
+			BurnDrvExit();
 		nBurnDrvActive = ~0U;
 	}
 #if defined(BUILD_NEOGEO) || defined(BUILD_PCE)
