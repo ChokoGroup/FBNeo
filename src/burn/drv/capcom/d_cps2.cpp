@@ -18174,17 +18174,17 @@ struct BurnDriver BurnDrvCpsSsf2xucj = {
 	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
 };
 
-// Vampire Savior: The Lord of Vampire (Hack, English Restoration RC2)
-// 2026-10-11
+// Vampire Savior: The Lord of Vampire (Hack, English Restoration RC3)
+// 2026-12-07
 static struct BurnRomInfo VsavreRomDesc[] = {
-	{ "vm3re.03d",		0x080000, 0x87184d16, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
-	{ "vm3re.04d",		0x080000, 0xc623f797, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vm3re.03d",		0x080000, 0xc772cfba, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vm3re.04d",		0x080000, 0x5d6ee266, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vm3j.05a",		0x080000, 0x95ce88d5, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vm3j.06b",		0x080000, 0x2c4297e0, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vm3re.07b",		0x080000, 0xb3cbf9a8, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vm3j.08a",		0x080000, 0x5773e5c9, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vm3j.09b",		0x080000, 0xd064f8b9, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
-	{ "vm3j.10b",		0x080000, 0x434518e9, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vm3re.10b",		0x080000, 0x4532db22, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 
 	{ "vm3re.13m",		0x400000, 0x25b89bee, CPS2_GFX | BRF_GRA },
 	{ "vm3re.15m",		0x400000, 0x7c4ed97c, CPS2_GFX | BRF_GRA },
@@ -18209,7 +18209,7 @@ STD_ROM_FN(Vsavre)
 
 struct BurnDriver BurnDrvCpsVsavre = {
 	"vsavre", "vsav", NULL, NULL, "2026",
-	"Vampire Savior: The Lord of Vampire (Hack, English Restoration RC2)\0", NULL, "Strygo", "CPS2",
+	"Vampire Savior: The Lord of Vampire (Hack, English Restoration RC3)\0", NULL, "Strygo", "CPS2",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_DSTLK,
 	NULL, VsavreRomInfo, VsavreRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
@@ -18217,11 +18217,11 @@ struct BurnDriver BurnDrvCpsVsavre = {
 	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
 };
 
-// Night Warriors 2: Darkstalkers Revenge (Hack, English RC3)
-// 2026-10-11
+// Night Warriors 2: Darkstalkers Revenge (Hack, English RC4)
+// 2026-12-07
 static struct BurnRomInfo Vhunt2teRomDesc[] = {
-	{ "vh2jte.03a",	0x080000, 0x1d20cdec, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
-	{ "vh2jte.04a",	0x080000, 0x15206969, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vh2jte.03a",	0x080000, 0xab14a9a1, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vh2jte.04a",	0x080000, 0x767452c0, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vh2j.05",	0x080000, 0xde34f624, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vh2j.06",	0x080000, 0x6a3b9897, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vh2j.07",	0x080000, 0xb021c029, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
@@ -18252,7 +18252,7 @@ STD_ROM_FN(Vhunt2te)
 
 struct BurnDriver BurnDrvCpsVhunt2te = {
 	"vhunt2te", "vhunt2", NULL, NULL, "2026",
-	"Night Warriors 2: Darkstalkers Revenge (Hack, English RC3)\0", NULL, "Strygo", "CPS2",
+	"Night Warriors 2: Darkstalkers Revenge (Hack, English RC4)\0", NULL, "Strygo", "CPS2",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_DSTLK,
 	NULL, Vhunt2teRomInfo, Vhunt2teRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
@@ -18260,11 +18260,11 @@ struct BurnDriver BurnDrvCpsVhunt2te = {
 	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
 };
 
-// Vampire Savior 2: The Lord of Vampire (Hack, English RC3)
-// 2026-10-11
+// Vampire Savior 2: The Lord of Vampire (Hack, English RC4)
+// 2026-12-07
 static struct BurnRomInfo Vsav2teRomDesc[] = {
-	{ "vs2jte.03",	0x080000, 0x5181d5a3, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
-	{ "vs2jte.04",	0x080000, 0x5ef14412, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vs2jte.03",	0x080000, 0x44d0aadf, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vs2jte.04",	0x080000, 0xb34fe51b, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vs2j.05",	0x080000, 0x61979638, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vs2j.06",	0x080000, 0xf37c5bc2, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
 	{ "vs2j.07",	0x080000, 0x8f885809, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
@@ -18295,7 +18295,7 @@ STD_ROM_FN(Vsav2te)
 
 struct BurnDriver BurnDrvCpsVsav2te = {
 	"vsav2te", "vsav2", NULL, NULL, "2026",
-	"Vampire Savior 2: The Lord of Vampire (Hack, English RC3)\0", NULL, "Strygo", "CPS2",
+	"Vampire Savior 2: The Lord of Vampire (Hack, English RC4)\0", NULL, "Strygo", "CPS2",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_DSTLK,
 	NULL, Vsav2teRomInfo, Vsav2teRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
@@ -18531,6 +18531,88 @@ struct BurnDriver BurnDrvCpsXmvsfexj = {
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_SF,
 	NULL, XmvsfexjRomInfo, XmvsfexjRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
+	Cps2Init, DrvExit, Cps2Frame, CpsRedraw, CpsAreaScan,
+	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
+};
+
+static struct BurnRomInfo DstlkexRomDesc[] = {
+	{ "vamex.03a",      0x080000, 0x4632ccd9, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.04b",      0x080000, 0x02ff804f, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.05a",      0x080000, 0x45304bd3, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.06a",      0x080000, 0x23afa78b, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.07a",      0x080000, 0xcc6f6d00, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamj.08a",      0x080000, 0x4b89f41f, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.09a",      0x080000, 0x30b930f3, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.10a",      0x080000, 0x74d3dcc8, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+
+	{ "vamex.13m",       0x400000, 0xa0d67452, CPS2_GFX | BRF_GRA },
+	{ "vamex.15m",       0x400000, 0x91ad50c9, CPS2_GFX | BRF_GRA },
+	{ "vamex.17m",       0x400000, 0x2e9e821a, CPS2_GFX | BRF_GRA },
+	{ "vamex.19m",       0x400000, 0x00839552, CPS2_GFX | BRF_GRA },
+	{ "vam.14m",       0x100000, 0xbd87243c, CPS2_GFX | BRF_GRA },
+	{ "vam.16m",       0x100000, 0xafec855f, CPS2_GFX | BRF_GRA },
+	{ "vam.18m",       0x100000, 0x3a033625, CPS2_GFX | BRF_GRA },
+	{ "vam.20m",       0x100000, 0x2bff6a89, CPS2_GFX | BRF_GRA },
+
+	{ "vamex.01",        0x020000, 0xc6baa602, CPS2_PRG_Z80 | BRF_ESS | BRF_PRG },
+	{ "vam.02",        0x020000, 0xcf7c97c7, CPS2_PRG_Z80 | BRF_ESS | BRF_PRG },
+
+	{ "vamex.11m",       0x200000, 0x8b25548d, CPS2_QSND | BRF_SND },
+	{ "vamex.12m",       0x200000, 0x816d255d, CPS2_QSND | BRF_SND },
+
+	{ "vampj.key",     0x000014, 0x8418cc6f, CPS2_ENCRYPTION_KEY },
+};
+
+STD_ROM_PICK(Dstlkex)
+STD_ROM_FN(Dstlkex)
+
+struct BurnDriver BurnDrvCpsDstlkex = {
+	"dstlkex", "dstlk", NULL, NULL, "2026",
+	"Darkstalkers: The Night Warriors EX (Hack, USA RC1)\0", NULL, "Strygo", "CPS2",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_DSTLK,
+	NULL, DstlkexRomInfo, DstlkexRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
+	Cps2Init, DrvExit, Cps2Frame, CpsRedraw, CpsAreaScan,
+	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
+};
+
+static struct BurnRomInfo DstlkexjRomDesc[] = {
+	{ "vamexj.03a",      0x080000, 0x390fc7b4, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamexj.04b",      0x080000, 0x88689ec0, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.05a",      0x080000, 0x45304bd3, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.06a",      0x080000, 0x23afa78b, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamex.07a",      0x080000, 0xcc6f6d00, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamj.08a",      0x080000, 0x4b89f41f, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamexj.09a",      0x080000, 0x188d6ef0, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+	{ "vamexj.10a",      0x080000, 0x69246ff0, CPS2_PRG_68K | BRF_ESS | BRF_PRG },
+
+	{ "vamexj.13m",       0x400000, 0x58da88f7, CPS2_GFX | BRF_GRA },
+	{ "vamexj.15m",       0x400000, 0x804baee1, CPS2_GFX | BRF_GRA },
+	{ "vamexj.17m",       0x400000, 0x02c74fd2, CPS2_GFX | BRF_GRA },
+	{ "vamexj.19m",       0x400000, 0x24a01888, CPS2_GFX | BRF_GRA },
+	{ "vam.14m",       0x100000, 0xbd87243c, CPS2_GFX | BRF_GRA },
+	{ "vam.16m",       0x100000, 0xafec855f, CPS2_GFX | BRF_GRA },
+	{ "vam.18m",       0x100000, 0x3a033625, CPS2_GFX | BRF_GRA },
+	{ "vam.20m",       0x100000, 0x2bff6a89, CPS2_GFX | BRF_GRA },
+
+	{ "vamex.01",        0x020000, 0xc6baa602, CPS2_PRG_Z80 | BRF_ESS | BRF_PRG },
+	{ "vam.02",        0x020000, 0xcf7c97c7, CPS2_PRG_Z80 | BRF_ESS | BRF_PRG },
+
+	{ "vamex.11m",       0x200000, 0x8b25548d, CPS2_QSND | BRF_SND },
+	{ "vamex.12m",       0x200000, 0x816d255d, CPS2_QSND | BRF_SND },
+
+	{ "vampj.key",     0x000014, 0x8418cc6f, CPS2_ENCRYPTION_KEY },
+};
+
+STD_ROM_PICK(Dstlkexj)
+STD_ROM_FN(Dstlkexj)
+
+struct BurnDriver BurnDrvCpsDstlkexj = {
+	"dstlkexj", "dstlk", NULL, NULL, "2026",
+	"Vampire: The Night Warriors EX (Hack, Japan RC1)\0", NULL, "Strygo", "CPS2",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK | BDF_HISCORE_SUPPORTED, 2, HARDWARE_CAPCOM_CPS2, GBF_VSFIGHT, FBF_DSTLK,
+	NULL, DstlkexjRomInfo, DstlkexjRomName, NULL, NULL, NULL, NULL, Cps2FightingInputInfo, NULL,
 	Cps2Init, DrvExit, Cps2Frame, CpsRedraw, CpsAreaScan,
 	&CpsRecalcPal, 0x1000, 384, 224, 4, 3
 };
