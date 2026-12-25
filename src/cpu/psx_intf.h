@@ -95,11 +95,15 @@ void   PsxGpuDrawDirect(UINT8 *pDest, INT32 nPitch, INT32 nBpp, INT32 nWidth, IN
 void   PsxGpuSetThreaded(INT32 enable);
 INT32  PsxGpuGetThreaded();
 INT32  PsxGpuDisplayEnabled();
+INT32  PsxGpuIsPal();					// the video standard the GPU is set to (GP1 08h bit 3): 1 = PAL
 // PsxGpuSetSnapLeft(1): show the picture from the left edge of the output,
 // ignoring where the horizontal display range (GP1 06h) would put it (a game
 // that starts its lines a little late then has no black border on the left).
 // Off by default (as the hardware); cleared by PsxInit().
 void   PsxGpuSetSnapLeft(INT32 enable);
+// PsxGpuSetLightgun(x, y): the light gun position the GPU latched (GP1 10h
+// info 08h: x in video clocks, y in lines), until GP1 0Dh clears it
+void   PsxGpuSetLightgun(INT32 x, INT32 y);
 
 // Send part of the BIOS area (physical addresses, end exclusive) to the
 // external handlers instead (System 10 EXIO board registers at 0x1fe00000).
@@ -140,6 +144,9 @@ void   PsxSio0Ack(INT64 nDelay);
 void   PsxSetGpuDmaPaced(INT32 nEnable);
 // PsxSetGpuConsoleFillRate(1) (after PsxInit): the GPU fill rates of the console
 void   PsxSetGpuConsoleFillRate(INT32 nEnable);
+// PsxSetSpuDmaTime(n) (after PsxInit): SPU write DMAs (channel 4) end n
+// 33.8688MHz ticks after they start. todo: figure out correct timing based on n_transfers
+void   PsxSetSpuDmaTime(UINT32 nTicks);
 // paced GPU DMA: pCb(ram32, addr, size) sees each packet (ram32[addr >> 2],
 // header excluded) just before the GPU takes it, and may change it in RAM
 // (game-specific fixes); cleared by PsxInit()
