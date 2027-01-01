@@ -1285,7 +1285,9 @@ static void OnActivateApp(HWND hwnd, BOOL fActivate, DWORD /* dwThreadId */)
 	}
 
 	if (fActivate) {
-		if (hInpdDlg || hInpCheatDlg || hInpDIPSWDlg || hDbgDlg || hMacroRecDlg) {
+		if (hInpdDlg || hInpCheatDlg || hInpDIPSWDlg || hMacroRecDlg) {
+			InputSetCooperativeLevel(false, false);		// the dialog has focus, not hScrnWnd
+		} else if (hDbgDlg) {
 			InputSetCooperativeLevel(false, bAlwaysProcessKeyboardInput);
 		} else {
 			GameInpCheckMouse();
@@ -3049,6 +3051,7 @@ static void OnCommand(HWND /*hDlg*/, int id, HWND /*hwndCtl*/, UINT codeNotify)
 		case MENU_GAMMA_OTHER: {
 			if (UseDialogs()) {
 				double nOldGamma = nGamma;
+				INT32 bOldDoGamma = bDoGamma;
 				bDoGamma = 1;
 				if (bDrvOkay) {
 					if (nVidSelect == 1) {
@@ -3058,8 +3061,15 @@ static void OnCommand(HWND /*hDlg*/, int id, HWND /*hwndCtl*/, UINT codeNotify)
 				}
 				InputSetCooperativeLevel(false, bAlwaysProcessKeyboardInput);
 				AudBlankSound();
-				GammaDialog();
-				if (nGamma > 0.999 && nGamma < 1.001) {
+				if (GammaDialog() != 1) {
+					nGamma = nOldGamma;
+					bDoGamma = bOldDoGamma;
+					ComputeGammaLUT();
+					if (nVidSelect == 1) {
+						VidInit();
+					}
+					SetBurnHighCol(nVidImageDepth);
+				} else if (nGamma > 0.999 && nGamma < 1.001) {
 					nGamma = nOldGamma;
 					bDoGamma = 0;
 					if (nVidSelect == 1) {

@@ -268,14 +268,17 @@ protected:
 
 	void wheelEvent(QWheelEvent* pEvent) override
 	{
-		const int nSteps = pEvent->angleDelta().y() / 120;
+		nWheelRem += pEvent->angleDelta().y();
+		const int nSteps = nWheelRem / 120;
 		if (nSteps) {
+			nWheelRem -= nSteps * 120;
 			QtInputMouseWheel(nSteps);
 		}
 	}
 
 	QPointF LastMousePos;
 	bool bLastMousePos = false;
+	int nWheelRem = 0;
 	bool bLeftDown = false, bLeftDragged = false, bRightDoubleClick = false;
 	QPointF LeftPressPos;
 	INT32 nMenuClick = 0;
@@ -471,6 +474,14 @@ bool ScrnTakeRepaintRequest()
 	return bRet;
 }
 
+void ScrnSettleRepaint()
+{
+	if (pScrnWindow) {
+		ScrnSettleTimer.start();
+		pScrnWindow->requestUpdate();
+	}
+}
+
 static INT32 Gcd(INT32 a, INT32 b)
 {
 	while (b) {
@@ -607,6 +618,8 @@ void ScrnShow()
 		return;
 	}
 
+	ScrnSettleRepaint();
+
 	if (pScrnMain) {
 		pScrnMain->showNormal();
 		pScrnMain->activateWindow();
@@ -705,8 +718,15 @@ static void ScrnArtworkResized()
 		pTimer->setSingleShot(true);
 		QObject::connect(pTimer, &QTimer::timeout, [] {
 			INT32 w, h;
+			if (nVidFullscreen) {
+				return;
+			}
 			if (ScrnGetArtworkTarget(&w, &h) && (w != nArtTargetW || h != nArtTargetH)) {
-				POST_INITIALISE_MESSAGE;
+				VidInit();
+				if (bVidOkay && (bRunPause || !bDrvOkay)) {
+					VidRedraw();
+					VidPaint(0);
+				}
 			}
 		});
 	}
@@ -1044,6 +1064,8 @@ static void OnActivateApp(bool bActivate)
 
 	if (bActivate) {
 		if (InpdIsOpen() || bInpCheatDlgOpen || bInpDIPSWDlgOpen || MacroRecIsOpen()) {
+			InputSetCooperativeLevel(false, false);
+		} else if (DbgIsOpen()) {
 			InputSetCooperativeLevel(false, bAlwaysProcessKeyboardInput);
 		} else {
 			GameInpCheckMouse();

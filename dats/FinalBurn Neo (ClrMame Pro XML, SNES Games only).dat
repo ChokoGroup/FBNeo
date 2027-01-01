@@ -3090,7 +3090,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="cbwarsj" sourcefile="snes/d_snes.cpp">
+	<game name="cbwarste" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>CB Chara Wars: The Lost Gaaag (Hack, v0.2)</description>
+		<year>2026</year>
+		<manufacturer>minhnhattonthat</manufacturer>
+		<rom name="CB Chara Wars - The Lost Gaaag T-Eng v0.2 (2026)(minhnhattonthat).sfc" size="2097152" crc="62d7e84e"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="cbwarsj" cloneof="cbwarste" romof="cbwarste" sourcefile="snes/d_snes.cpp">
 		<description>CB Chara Wars: Ushinawareta Gag (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Banpresto</manufacturer>
@@ -3099,26 +3108,26 @@
 		<driver status="good"/>
 	</game>
 	<game name="champwcsoccere" cloneof="champwcsoccer" romof="champwcsoccer" sourcefile="snes/d_snes.cpp">
-		<description>Champions - World Class Soccer (Euro)</description>
+		<description>Champions: World Class Soccer (Euro)</description>
 		<year>1993</year>
-		<manufacturer>Acclaim Ent.</manufacturer>
-		<rom name="Champions - World Class Soccer (E)(1993)(Acclaim Ent.).sfc" size="1048576" crc="d89c8156"/>
+		<manufacturer>Acclaim Entertainment</manufacturer>
+		<rom name="Champions - World Class Soccer (E)(1993)(Acclaim Entertainment).sfc" size="1048576" crc="d89c8156"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="champwcsoccerj" cloneof="champwcsoccer" romof="champwcsoccer" sourcefile="snes/d_snes.cpp">
-		<description>Champions - World Class Soccer (Japan)</description>
+		<description>Champions: World Class Soccer (Japan)</description>
 		<year>1993</year>
-		<manufacturer>Acclaim Ent.</manufacturer>
-		<rom name="Champions - World Class Soccer (J)(1993)(Acclaim Ent.).sfc" size="1048576" crc="07cad002"/>
+		<manufacturer>Acclaim Entertainment</manufacturer>
+		<rom name="Champions - World Class Soccer (J)(1993)(Acclaim Entertainment).sfc" size="1048576" crc="07cad002"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="champwcsoccer" sourcefile="snes/d_snes.cpp">
-		<description>Champions - World Class Soccer (USA)</description>
+		<description>Champions: World Class Soccer (USA)</description>
 		<year>1993</year>
-		<manufacturer>Acclaim Ent.</manufacturer>
-		<rom name="Champions - World Class Soccer (U)(1993)(Acclaim Ent.).sfc" size="1048576" crc="bcd59d08"/>
+		<manufacturer>Acclaim Entertainment</manufacturer>
+		<rom name="Champions - World Class Soccer (U)(1993)(Acclaim Entertainment).sfc" size="1048576" crc="bcd59d08"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -3464,16 +3473,8 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="clayfighttt" sourcefile="snes/d_snes.cpp">
-		<description>Clay Fighter - Tournament Edition (USA)</description>
-		<year>1994</year>
-		<manufacturer>Interplay</manufacturer>
-		<rom name="Clay Fighter - Tournament Edition (U)(1994)(Interplay).sfc" size="3145728" crc="b360f7af"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="clayfight2e" cloneof="clayfight2" romof="clayfight2" sourcefile="snes/d_snes.cpp">
-		<description>Clay Fighter 2 - Judgment Clay (Euro)</description>
+		<description>Clay Fighter 2: Judgment Clay (Euro)</description>
 		<year>1994</year>
 		<manufacturer>Interplay</manufacturer>
 		<rom name="Clay Fighter 2 - Judgment Clay (E)(1994)(Interplay).sfc" size="3145728" crc="caa9abf1"/>
@@ -3481,10 +3482,27 @@
 		<driver status="good"/>
 	</game>
 	<game name="clayfight2" sourcefile="snes/d_snes.cpp">
-		<description>Clay Fighter 2 - Judgment Clay (USA)</description>
+		<description>Clay Fighter 2: Judgment Clay (USA)</description>
 		<year>1994</year>
 		<manufacturer>Interplay</manufacturer>
 		<rom name="Clay Fighter 2 - Judgment Clay (U)(1994)(Interplay).sfc" size="3145728" crc="20b5c364"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="clayfight2esc" cloneof="clayfight2" romof="clayfight2" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Clay Fighter 2: Judgment Clay - Enable Secret Characters (Hack)</description>
+		<year>2022</year>
+		<manufacturer>Docrow</manufacturer>
+		<rom name="Clay Fighter 2 - Judgment Clay - Enable Secret Characters (2022)(Docrow).sfc" size="3670016" crc="be813c2b"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="clayfighttt" sourcefile="snes/d_snes.cpp">
+		<description>Clay Fighter: Tournament Edition (USA)</description>
+		<year>1994</year>
+		<manufacturer>Interplay</manufacturer>
+		<rom name="Clay Fighter - Tournament Edition (U)(1994)(Interplay).sfc" size="3145728" crc="b360f7af"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -5676,6 +5694,15 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="dreadroll" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Dreadroll (HB, v0.9.1)</description>
+		<year>2026</year>
+		<manufacturer>Moonlit Soft</manufacturer>
+		<rom name="Dreadroll v0.9.1 (2026)(Moonlit Soft).sfc" size="262144" crc="ca07e02f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="dreamazete" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Dream Maze: The Kigurumi Adventure (Hack, English v1.0b)</description>
@@ -7334,6 +7361,14 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="slamdunksgj" sourcefile="snes/d_snes.cpp">
+		<description>From TV Animation Slam Dunk: Shikyou Gekitotsu!! (Japan)</description>
+		<year>1994</year>
+		<manufacturer>Bandai</manufacturer>
+		<rom name="From TV Animation Slam Dunk - Shikyou Gekitotsu!! (J)(1994)(Bandai).sfc" size="1572864" crc="35b21bba"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="frontmissionte" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Front Mission (Hack, English v1.02)</description>
@@ -7680,8 +7715,17 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="gegekitarou" sourcefile="snes/d_snes.cpp">
-		<description>Gegege no Kitarou - Fukkatsu! Tenma Daiou (Japan)</description>
+	<game name="gegekitaroute" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Gegege no Kitarou: Fukkatsu! Tenma Daiou (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>minhnhattonthat</manufacturer>
+		<rom name="Gegege no Kitarou - Fukkatsu! Tenma Daiou T-Eng (2026)(minhnhattonthat).sfc" size="2097152" crc="b026ee6f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="gegekitarouj" cloneof="gegekitaroute" romof="gegekitaroute" sourcefile="snes/d_snes.cpp">
+		<description>Gegege no Kitarou: Fukkatsu! Tenma Daiou (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Bandai</manufacturer>
 		<rom name="Gegege no Kitarou - Fukkatsu! Tenma Daiou (J)(1993)(Bandai).sfc" size="1048576" crc="e51fb6f8"/>
@@ -7689,7 +7733,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="gekidangan" sourcefile="snes/d_snes.cpp">
-		<description>Gekitotsu Dangan - Battle Mobile (Japan)</description>
+		<description>Gekitotsu Dangan: Battle Mobile (Japan)</description>
 		<year>1993</year>
 		<manufacturer>System Sacom Corp.</manufacturer>
 		<rom name="Gekitotsu Dangan - Battle Mobile (J)(1993)(System Sacom Corp.).sfc" size="1048576" crc="3e88e883"/>
@@ -7713,7 +7757,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="genghiskhanii" sourcefile="snes/d_snes.cpp">
-		<description>Genghis Khan II - Clan of the Gray Wolf (USA)</description>
+		<description>Genghis Khan II: Clan of the Gray Wolf (USA)</description>
 		<year>1993</year>
 		<manufacturer>Koei</manufacturer>
 		<rom name="Genghis Khan II - Clan of the Gray Wolf (U)(1993)(Koei).sfc" size="1048576" crc="d7875512"/>
@@ -9872,7 +9916,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="kickoff3" sourcefile="snes/d_snes.cpp">
-		<description>Kick Off 3 - European Challenge (Euro)</description>
+		<description>Kick Off 3: European Challenge (Euro)</description>
 		<year>1994</year>
 		<manufacturer>Vic Tokai - Anco</manufacturer>
 		<rom name="Kick Off 3 - European Challenge (E)(1994)(Vic Tokai - Anco).sfc" size="1048576" crc="1ac7f523"/>
@@ -9920,7 +9964,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="kikikaikai" cloneof="pockyrocky" romof="pockyrocky" sourcefile="snes/d_snes.cpp">
-		<description>Kiki Kaikai - Nazo no Kuro Manteau (Japan)</description>
+		<description>Kiki Kaikai: Nazo no Kuro Manteau (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Natsume</manufacturer>
 		<rom name="Kiki Kaikai - Nazo no Kuro Manteau (J)(1992)(Natsume).sfc" size="1048576" crc="1c57f2c6"/>
@@ -9928,7 +9972,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="kikikaikai2" cloneof="pockyrocky2" romof="pockyrocky2" sourcefile="snes/d_snes.cpp">
-		<description>Kiki Kaikai - Tsukiyo Soushi (Japan)</description>
+		<description>Kiki Kaikai: Tsukiyo Soushi (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Natsume</manufacturer>
 		<rom name="Kiki Kaikai - Tsukiyo Soushi (J)(1994)(Natsume).sfc" size="1572864" crc="5c971bed"/>
@@ -10109,8 +10153,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="kdzbr" cloneof="dczbrte" romof="dczbrte" sourcefile="snes/d_snes.cpp">
+		<description>Kishin Douji Zenki: Battle Raiden (Japan)</description>
+		<year>1995</year>
+		<manufacturer>Hudson Soft</manufacturer>
+		<rom name="Kishin Douji Zenki - Battle Raiden (J)(1995)(Hudson Soft).sfc" size="2097152" crc="0becfc92"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="kdzdr" sourcefile="snes/d_snes.cpp">
-		<description>Kishin Douji Zenki - Denei Raibu (Japan)</description>
+		<description>Kishin Douji Zenki: Denei Raibu (Japan)</description>
 		<year>1995</year>
 		<manufacturer>Hudson Soft</manufacturer>
 		<rom name="Kishin Douji Zenki - Denei Raibu (J)(1995)(Hudson Soft).sfc" size="2097152" crc="068cc21b"/>
@@ -10118,18 +10170,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="kdztm" sourcefile="snes/d_snes.cpp">
-		<description>Kishin Douji Zenki - Tenchi Meidou (Japan)</description>
+		<description>Kishin Douji Zenki: Tenchi Meidou (Japan)</description>
 		<year>1996</year>
 		<manufacturer>Hudson Soft</manufacturer>
 		<rom name="Kishin Douji Zenki - Tenchi Meidou (J)(1996)(Hudson Soft).sfc" size="2097152" crc="d910990c"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="kdzbr" cloneof="dczbrte" romof="dczbrte" sourcefile="snes/d_snes.cpp">
-		<description>Kishin Douji Zenki: Battle Raiden (Japan)</description>
-		<year>1995</year>
-		<manufacturer>Hudson Soft</manufacturer>
-		<rom name="Kishin Douji Zenki - Battle Raiden (J)(1995)(Hudson Soft).sfc" size="2097152" crc="0becfc92"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11368,11 +11412,37 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="makeruna" cloneof="kendorage" romof="kendorage" sourcefile="snes/d_snes.cpp">
+	<game name="makerunate" cloneof="kendorage" romof="kendorage" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Makeruna! Makendou (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>mtlgames</manufacturer>
+		<rom name="Makeruna! Makendou T-Eng (2026)(mtlgames).sfc" size="1048576" crc="2ca49b93"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="makerunaj" cloneof="kendorage" romof="kendorage" sourcefile="snes/d_snes.cpp">
 		<description>Makeruna! Makendou (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Datam Polystar</manufacturer>
 		<rom name="Makeruna! Makendou (J)(1993)(Datam Polystar).sfc" size="1048576" crc="bb95bc9f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="makeruna2te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Makeruna! Makendou 2 (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>mtlgames</manufacturer>
+		<rom name="Makeruna! Makendou 2 T-Eng (2026)(mtlgames).sfc" size="4194304" crc="51b9388d"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="makeruna2j" cloneof="makeruna2te" romof="makeruna2te" sourcefile="snes/d_snes.cpp">
+		<description>Makeruna! Makendou 2 (Japan)</description>
+		<year>1995</year>
+		<manufacturer>Datam Polystar</manufacturer>
+		<rom name="Makeruna! Makendou 2 (J)(1995)(Datam Polystar).sfc" size="2097152" crc="a20fbb88"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11684,11 +11754,20 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="mazingerz" sourcefile="snes/d_snes.cpp">
+	<game name="mazingerzj" cloneof="mazingerzte" romof="mazingerzte" sourcefile="snes/d_snes.cpp">
 		<description>Mazinger Z (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Bandai</manufacturer>
 		<rom name="Mazinger Z (J)(1993)(Bandai).sfc" size="1048576" crc="202b3738"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="mazingerzte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Mazinger Z T-Eng (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>Segata Kenshiro</manufacturer>
+		<rom name="Mazinger Z T-Eng (2026)(Segata Kenshiro).sfc" size="2097152" crc="8d5e7903"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -11744,7 +11823,7 @@
 	</game>
 	<game name="megalomaniaj" cloneof="megalomaniae" romof="megalomaniae" sourcefile="snes/d_snes.cpp">
 		<comment>'SNES Mouse' compatible game (Set Dipswitches)</comment>
-		<description>Mega lo Mania - Jikuu Daisenryaku (Japan)</description>
+		<description>Mega lo Mania: Jikuu Daisenryaku (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Imagineer</manufacturer>
 		<rom name="Mega lo Mania - Jikuu Daisenryaku (J)(1993)(Imagineer).sfc" size="1048576" crc="f23bc69e"/>
@@ -11782,6 +11861,15 @@
 		<year>1995</year>
 		<manufacturer>Capcom</manufacturer>
 		<rom name="Mega Man 7 (U)(1995)(Capcom).sfc" size="2097152" crc="2d947536"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="megaman7ex" cloneof="megaman7" romof="megaman7" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Mega Man 7 - EX Edition (English/Portuguese) (Hack, v2.0)</description>
+		<year>2026</year>
+		<manufacturer>VrepliroidV</manufacturer>
+		<rom name="Mega Man 7 - EX Edition v2.0 (2026)(VrepliroidV).sfc" size="6291456" crc="bf39df79"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -12423,7 +12511,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="monopoly2" sourcefile="snes/d_snes.cpp">
+	<game name="monopoly2te" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Monopoly Game 2, The (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>jadekitten</manufacturer>
+		<rom name="Monopoly Game 2, The T-Eng (2026)(jadekitten).sfc" size="4194304" crc="fbd3530f"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="monopoly2j" cloneof="monopoly2te" romof="monopoly2te" sourcefile="snes/d_snes.cpp">
 		<description>Monopoly Game 2, The (Japan, Rev. 1)</description>
 		<year>1995</year>
 		<manufacturer>Tomy - Ape</manufacturer>
@@ -12591,6 +12688,23 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="motokowkj" cloneof="motokowkte" romof="motokowkte" sourcefile="snes/d_snes.cpp">
+		<description>Motoko-chan no Wonder Kitchen (Japan)</description>
+		<year>1993</year>
+		<manufacturer>Ajinomoto</manufacturer>
+		<rom name="Motoko-chan no Wonder Kitchen (J)(1993)(Ajinomoto).sfc" size="1048576" crc="18aff666"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="motokowkte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Motoko-chan's Wonder Kitchen (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>CYRU5</manufacturer>
+		<rom name="Motoko-chan's Wonder Kitchen T-Eng (2026)(CYRU5).sfc" size="1048576" crc="311e3a73"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="mountbikerally" cloneof="cannondalecup" romof="cannondalecup" sourcefile="snes/d_snes.cpp">
 		<description>Mountain Bike Rally (USA)</description>
 		<year>1995</year>
@@ -12700,7 +12814,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="musya" sourcefile="snes/d_snes.cpp">
-		<description>Musya - The Classic Japanese Tale of Horror (USA)</description>
+		<description>Musya: The Classic Japanese Tale of Horror (USA)</description>
 		<year>1992</year>
 		<manufacturer>Seta</manufacturer>
 		<rom name="Musya - The Classic Japanese Tale of Horror (U)(1992)(Seta).sfc" size="1048576" crc="011907a4"/>
@@ -12750,7 +12864,16 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="natsukicb" sourcefile="snes/d_snes.cpp">
+	<game name="natsukicbte" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Natsuki Crisis Battle (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>Game Translate</manufacturer>
+		<rom name="Natsuki Crisis Battle T-Eng (2026)(Game Translate).sfc" size="2621440" crc="a90cf656"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="natsukicbj" cloneof="natsukicbte" romof="natsukicbte" sourcefile="snes/d_snes.cpp">
 		<description>Natsuki Crisis Battle (Japan)</description>
 		<year>1995</year>
 		<manufacturer>Angel(Bandai)</manufacturer>
@@ -12763,6 +12886,15 @@
 		<year>1994</year>
 		<manufacturer>Natsume</manufacturer>
 		<rom name="Natsume Championship Wrestling (U)(1994)(Natsume).sfc" size="2097152" crc="d4dc20e1"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="navyseals" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>Navy Seals (HB)</description>
+		<year>2026</year>
+		<manufacturer>MaGic GaMes</manufacturer>
+		<rom name="Navy Seals (2026)(MaGic GaMes).sfc" size="2097152" crc="dfce6f09"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -13547,12 +13679,21 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="othelloj" sourcefile="snes/d_snes.cpp">
+	<game name="othellote" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Othello World (Hack, English)</description>
+		<year>2026</year>
+		<manufacturer>mtlgames</manufacturer>
+		<rom name="Othello World T-Eng (2026)(mtlgames).sfc" size="2097152" crc="7841e0f3"/>
+		<video type="raster" orientation="horizontal" width="512" height="462" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="othelloj" cloneof="othellote" romof="othellote" sourcefile="snes/d_snes.cpp">
 		<description>Othello World (Japan)</description>
 		<year>1992</year>
 		<manufacturer>Tsukuda Original</manufacturer>
 		<rom name="Othello World (J)(1992)(Tsukuda Original).sfc" size="1048576" crc="1345ed19"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<video type="raster" orientation="horizontal" width="512" height="462" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="othercastle2" cloneof="supercastlevania4" romof="supercastlevania4" sourcefile="snes/d_snes.cpp">
@@ -13574,7 +13715,7 @@
 	</game>
 	<game name="otogirisoute" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Otogirisou - Hypericum Perforatum (Hack, English v1.2)</description>
+		<description>Otogirisou: Hypericum Perforatum (Hack, English v1.2)</description>
 		<year>2025</year>
 		<manufacturer>ButThouMust</manufacturer>
 		<rom name="Otogirisou T-Eng v1.2 (2025)(ButThouMust).sfc" size="1572864" crc="454d3b37"/>
@@ -14230,10 +14371,10 @@
 		<driver status="good"/>
 	</game>
 	<game name="pokonyan" sourcefile="snes/d_snes.cpp">
-		<description>Pokonyan! - Henpokorin Adventure (Japan)</description>
+		<description>Pokonyan! Henpokorin Adventure (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Toho Co.</manufacturer>
-		<rom name="Pokonyan! - Henpokorin Adventure (J)(1994)(Toho Co.).sfc" size="1048576" crc="d16810cd"/>
+		<rom name="Pokonyan! Henpokorin Adventure (J)(1994)(Toho Co.).sfc" size="1048576" crc="d16810cd"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -14269,23 +14410,6 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="popeyej" cloneof="popeyete" romof="popeyete" sourcefile="snes/d_snes.cpp">
-		<description>Popeye - Ijiwaru Majo Sea Hag no Maki (Japan)</description>
-		<year>1994</year>
-		<manufacturer>Technos Japan</manufacturer>
-		<rom name="Popeye - Ijiwaru Majo Sea Hag no Maki (J)(1994)(Technos Japan).sfc" size="1572864" crc="f5bfcd90"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
-	<game name="popeyete" sourcefile="snes/d_snes.cpp">
-		<comment>Hack</comment>
-		<description>Popeye - Tale of Teasing Witch Sea Hag (Hack, English)</description>
-		<year>2008</year>
-		<manufacturer>KingMike's Translations</manufacturer>
-		<rom name="Popeye - Tale of Teasing Witch Sea Hag T-Eng (2008)(KingMike’s Translations).sfc" size="1572864" crc="749a6f69"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="popeyetp" cloneof="popeyete" romof="popeyete" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
 		<description>Popeye: A Historia da Bruxa do Mar (Hack, Portuguese v.Alfa 17)</description>
@@ -14295,12 +14419,29 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
+	<game name="popeyej" cloneof="popeyete" romof="popeyete" sourcefile="snes/d_snes.cpp">
+		<description>Popeye: Ijiwaru Majo Sea Hag no Maki (Japan)</description>
+		<year>1994</year>
+		<manufacturer>Technos Japan</manufacturer>
+		<rom name="Popeye - Ijiwaru Majo Sea Hag no Maki (J)(1994)(Technos Japan).sfc" size="1572864" crc="f5bfcd90"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="popeyete" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Popeye: Tale of Teasing Witch Sea Hag (Hack, English)</description>
+		<year>2008</year>
+		<manufacturer>KingMike's Translations</manufacturer>
+		<rom name="Popeye - Tale of Teasing Witch Sea Hag T-Eng (2008)(KingMike’s Translations).sfc" size="1572864" crc="749a6f69"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
 	<game name="popfulmailte" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Popful Mail (Hack, English v2.0)</description>
+		<description>Popful Mail (Hack, English v2.0.1)</description>
 		<year>2026</year>
 		<manufacturer>Netrunner, JosepMC</manufacturer>
-		<rom name="Popful Mail T-Eng v2.0 (2026)(Netrunner, JosepMC).sfc" size="2097152" crc="fca1733a"/>
+		<rom name="Popful Mail T-Eng v2.0.1 (2026)(Netrunner, JosepMC).sfc" size="2097152" crc="7457c8bc"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16123,19 +16264,19 @@
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
-	<game name="shientbc" cloneof="shienrevenge" romof="shienrevenge" sourcefile="snes/d_snes.cpp">
-		<description>Shien - The Blade Chaser (Japan)</description>
-		<year>1994</year>
-		<manufacturer>Dynamic Kikaku</manufacturer>
-		<rom name="Shien - The Blade Chaser (J)(1994)(Dynamic Kikaku).sfc" size="2097152" crc="17db8d06"/>
-		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
-		<driver status="good"/>
-	</game>
 	<game name="shienrevenge" sourcefile="snes/d_snes.cpp">
 		<description>Shien's Revenge (USA)</description>
 		<year>1994</year>
 		<manufacturer>Vic Tokai</manufacturer>
 		<rom name="Shien's Revenge (U)(1994)(Vic Tokai).sfc" size="2097152" crc="5bb2e6c3"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="shientbc" cloneof="shienrevenge" romof="shienrevenge" sourcefile="snes/d_snes.cpp">
+		<description>Shien: The Blade Chaser (Japan)</description>
+		<year>1994</year>
+		<manufacturer>Dynamic Kikaku</manufacturer>
+		<rom name="Shien - The Blade Chaser (J)(1994)(Dynamic Kikaku).sfc" size="2097152" crc="17db8d06"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -16218,7 +16359,7 @@
 	</game>
 	<game name="shinkouhate" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Shin Nekketsu Kouha - Kunio-tachi no Banka (Hack, English)</description>
+		<description>Shin Nekketsu Kouha: Kunio-tachi no Banka (Hack, English)</description>
 		<year>2002</year>
 		<manufacturer>Aeon Genesis</manufacturer>
 		<rom name="Shin Nekketsu Kouha - Kunio-tachi no Banka T-Eng (2002)(Aeon Genesis).sfc" size="2097664" crc="71012823"/>
@@ -16226,7 +16367,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="shinkouhaj" cloneof="shinkouhate" romof="shinkouhate" sourcefile="snes/d_snes.cpp">
-		<description>Shin Nekketsu Kouha - Kunio-tachi no Banka (Japan)</description>
+		<description>Shin Nekketsu Kouha: Kunio-tachi no Banka (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Technos</manufacturer>
 		<rom name="Shin Nekketsu Kouha - Kunio-tachi no Banka (J)(1994)(Technos).sfc" size="2097152" crc="31be696c"/>
@@ -17454,6 +17595,15 @@
 		<year>1996</year>
 		<manufacturer>Capcom</manufacturer>
 		<rom name="Street Fighter Alpha 2 (U)(1996)(Capcom).sfc" size="4194304" crc="9c59ddff"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="sfalpha2ee" cloneof="sfalpha2" romof="sfalpha2" sourcefile="snes/d_snes.cpp">
+		<comment>Hack, S-DD1 enhancement chip</comment>
+		<description>Street Fighter Alpha 2 - Enhanced Edition (Hack, v5)</description>
+		<year>2026</year>
+		<manufacturer>joflof</manufacturer>
+		<rom name="Street Fighter Alpha 2 - Enhanced Edition v5 (2026)(joflof).sfc" size="4194304" crc="32bdc208"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -19587,6 +19737,15 @@
 		<year>1994</year>
 		<manufacturer>Nintendo</manufacturer>
 		<rom name="Super Punch-Out!! (U)(1994)(Nintendo).sfc" size="2097152" crc="e2f92f84"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="superpunchoutse" cloneof="superpunchout" romof="superpunchout" sourcefile="snes/d_snes.cpp">
+		<comment>Hack</comment>
+		<description>Super Punch-Out!! - Special Edition (Hack, v2.0)</description>
+		<year>2026</year>
+		<manufacturer>gallaux</manufacturer>
+		<rom name="Super Punch-Out!! - Special Edition v2.0 (2026)(gallaux).sfc" size="2621440" crc="c3c0a547"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
@@ -22577,15 +22736,24 @@
 		<driver status="good"/>
 	</game>
 	<game name="wolf3dj" cloneof="wolf3d" romof="wolf3d" sourcefile="snes/d_snes.cpp">
-		<description>Wolfenstein 3D - The Claw of Eisenfaust (Japan)</description>
+		<description>Wolfenstein 3-D: The Claw of Eisenfaust (Japan)</description>
 		<year>1993</year>
 		<manufacturer>Imagineer</manufacturer>
-		<rom name="Wolfenstein 3D - The Claw of Eisenfaust (J)(1993)(Imagineer).sfc" size="1048576" crc="cc47b8f9"/>
+		<rom name="Wolfenstein 3-D - The Claw of Eisenfaust (J)(1993)(Imagineer).sfc" size="1048576" crc="cc47b8f9"/>
+		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
+		<driver status="good"/>
+	</game>
+	<game name="wolf3dh" sourcefile="snes/d_snes.cpp">
+		<comment>Homebrew</comment>
+		<description>WolfSNenstein 3-D (HB)</description>
+		<year>2026</year>
+		<manufacturer>Harry Ordyne</manufacturer>
+		<rom name="WolfSNenstein 3-D (2026)(Harry Ordyne).sfc" size="2097152" crc="215638f7"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>
 	<game name="wolverinee" cloneof="wolverine" romof="wolverine" sourcefile="snes/d_snes.cpp">
-		<description>Wolverine - Adamantium Rage (Euro)</description>
+		<description>Wolverine: Adamantium Rage (Euro)</description>
 		<year>1994</year>
 		<manufacturer>Ljn</manufacturer>
 		<rom name="Wolverine - Adamantium Rage (E)(1994)(Ljn).sfc" size="2097152" crc="78fc0d86"/>
@@ -22593,7 +22761,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="wolverinej" cloneof="wolverine" romof="wolverine" sourcefile="snes/d_snes.cpp">
-		<description>Wolverine - Adamantium Rage (Japan)</description>
+		<description>Wolverine: Adamantium Rage (Japan)</description>
 		<year>1994</year>
 		<manufacturer>Ljn</manufacturer>
 		<rom name="Wolverine - Adamantium Rage (J)(1994)(Ljn).sfc" size="2097152" crc="d9119d9b"/>
@@ -22601,7 +22769,7 @@
 		<driver status="good"/>
 	</game>
 	<game name="wolverine" sourcefile="snes/d_snes.cpp">
-		<description>Wolverine - Adamantium Rage (USA)</description>
+		<description>Wolverine: Adamantium Rage (USA)</description>
 		<year>1994</year>
 		<manufacturer>Ljn</manufacturer>
 		<rom name="Wolverine - Adamantium Rage (U)(1994)(Ljn).sfc" size="2097152" crc="4e62d6bf"/>
@@ -23136,10 +23304,10 @@
 	</game>
 	<game name="yuuyuutokute" sourcefile="snes/d_snes.cpp">
 		<comment>Hack</comment>
-		<description>Yu Yu Hakusho: Special Edition (Hack, English v1.1)</description>
+		<description>Yu Yu Hakusho: Special Edition (Hack, English v11.0)</description>
 		<year>2026</year>
 		<manufacturer>maioni</manufacturer>
-		<rom name="Yu Yu Hakusho - Special Edition T-Eng v1.1 (2026)(maioni).sfc" size="3678976" crc="735bbf45"/>
+		<rom name="Yu Yu Hakusho - Special Edition T-Eng v11.0 (2026)(maioni).sfc" size="3678976" crc="85c7573b"/>
 		<video type="raster" orientation="horizontal" width="512" height="448" aspectx="4" aspecty="3"/>
 		<driver status="good"/>
 	</game>

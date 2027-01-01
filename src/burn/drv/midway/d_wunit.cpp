@@ -345,6 +345,69 @@ static struct BurnDIPInfo NbahangtDIPList[]=
 
 STDDIPINFO(Nbahangt)
 
+static struct BurnDIPInfo NbamhtgDIPList[]=
+{
+	DIP_OFFSET(0x28)
+	{0x00, 0xff, 0xff, 0x7d, NULL		},
+	{0x01, 0xff, 0xff, 0x7f, NULL		},
+
+	{0   , 0xfe, 0   ,    2, "Test Switch"		},
+	{0x00, 0x01, 0x01, 0x01, "Off"		},
+	{0x00, 0x01, 0x01, 0x00, "On"		},
+
+	{0   , 0xfe, 0   ,    2, "Powerup Test"		},
+	{0x00, 0x01, 0x02, 0x00, "Off"		},
+	{0x00, 0x01, 0x02, 0x02, "On"		},
+
+	{0   , 0xfe, 0   ,    2, "Fatality Pushes"		},
+	{0x00, 0x01, 0x08, 0x08, "Code Only"		},
+	{0x00, 0x01, 0x08, 0x00, "Always On"		},
+
+	{0   , 0xfe, 0   ,    2, "Unlimited Turbo"		},
+	{0x00, 0x01, 0x10, 0x10, "Code Only"		},
+	{0x00, 0x01, 0x10, 0x00, "All Players"		},
+
+	{0   , 0xfe, 0   ,    2, "Fast Passing"		},
+	{0x00, 0x01, 0x20, 0x20, "Code Only"		},
+	{0x00, 0x01, 0x20, 0x00, "All Players"		},
+
+	{0   , 0xfe, 0   ,    2, "Hyper Speed"		},
+	{0x00, 0x01, 0x04, 0x04, "Code Only"		},
+	{0x00, 0x01, 0x04, 0x00, "All Players"		},
+
+	{0   , 0xfe, 0   ,    2, "Team Zone"		},
+	{0x00, 0x01, 0x40, 0x40, "Off"		},
+	{0x00, 0x01, 0x40, 0x00, "On"		},
+
+	{0   , 0xfe, 0   ,    2, "Cabinet"		},
+	{0x00, 0x01, 0x80, 0x00, "2-player"		},
+	{0x00, 0x01, 0x80, 0x80, "4-player"		},
+
+	{0   , 0xfe, 0   ,    3, "Counters"		},
+	{0x01, 0x01, 0x03, 0x03, "One, 1/1"		},
+	{0x01, 0x01, 0x03, 0x02, "One, Totalizing"		},
+	{0x01, 0x01, 0x03, 0x01, "Two, 1/1"		},
+
+	{0   , 0xfe, 0   ,    3, "Country"		},
+	{0x01, 0x01, 0x0c, 0x0c, "USA"		},
+	{0x01, 0x01, 0x0c, 0x08, "French"		},
+	{0x01, 0x01, 0x0c, 0x04, "German"		},
+
+	{0   , 0xfe, 0   ,    6, "Coinage"		},
+	{0x01, 0x01, 0x70, 0x70, "1"		},
+	{0x01, 0x01, 0x70, 0x30, "2"		},
+	{0x01, 0x01, 0x70, 0x50, "3"		},
+	{0x01, 0x01, 0x70, 0x10, "4"		},
+	{0x01, 0x01, 0x70, 0x60, "ECA"		},
+	{0x01, 0x01, 0x70, 0x00, "Free Play"		},
+
+	{0   , 0xfe, 0   ,    2, "Coinage Source"		},
+	{0x01, 0x01, 0x80, 0x80, "Dipswitch"		},
+	{0x01, 0x01, 0x80, 0x00, "CMOS"		},
+};
+
+STDDIPINFO(Nbamhtg)
+
 static struct BurnInputInfo RmpgwtInputList[] = {
 	{"P1 Coin",		    BIT_DIGITAL,	nWolfUnitJoy3 + 0,	"p1 coin"},
 	{"P1 Start",		BIT_DIGITAL,	nWolfUnitJoy3 + 2,	"p1 start"},
@@ -781,60 +844,60 @@ struct BurnDriver BurnDrvUmk3 = {
 };
 
 
-// Mortal Kombat Trilogy (Hack, Backport RC2)
-// 2026-12-20
+// Mortal Kombat Trilogy (Hack, Backport RC3)
+// 2026-12-28
 static struct BurnRomInfo mk3trlgyRomDesc[] = {
-	{ "mk3trlgy.u54",                               0x100000, 0xb4af27b0, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010
-	{ "mk3trlgy.u63",                               0x100000, 0xf8bc5fda, 1 | BRF_PRG | BRF_ESS }, //  1
+	{ "mk3trlgy.u54",                               0x100000, 0xaecbbf21, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010
+	{ "mk3trlgy.u63",                               0x100000, 0x51dcecee, 1 | BRF_PRG | BRF_ESS }, //  1
 
-	{ "l2.0_mortal_kombat_3_u2_ultimate.u2",        0x100000, 0x4bcc5351, 2 | BRF_PRG | BRF_ESS }, //  2 DCS sound banks
+	{ "l2.0_mortal_kombat_3_u2_ultimate.u2",        0x100000, 0xcdc89acc, 2 | BRF_PRG | BRF_ESS }, //  2 DCS sound banks
 	{ "l1_mortal_kombat_3_u3_music_spch.u3",        0x100000, 0x856fe411, 2 | BRF_PRG | BRF_ESS }, //  3
 	{ "l1_mortal_kombat_3_u4_music_spch.u4",        0x100000, 0x428a406f, 2 | BRF_PRG | BRF_ESS }, //  4
 	{ "l1_mortal_kombat_3_u5_music_spch.u5",        0x100000, 0x3b98a09f, 2 | BRF_PRG | BRF_ESS }, //  5
-	{ "mk3trlgy.u6",                                0x100000, 0x74450131, 2 | BRF_PRG | BRF_ESS }, //  6
-	{ "mk3trlgy.u7",                                0x100000, 0x4636f7e8, 2 | BRF_PRG | BRF_ESS }, //  7
+	{ "mk3trlgy.u6",                                0x100000, 0x18d87e97, 2 | BRF_PRG | BRF_ESS }, //  6
+	{ "mk3trlgy.u7",                                0x100000, 0x427e7e70, 2 | BRF_PRG | BRF_ESS }, //  7
 	{ "mk3trlgy.u8",                                0x100000, 0xb2df249d, 2 | BRF_PRG | BRF_ESS }, //  8
 	{ "mk3trlgy.u9",                                0x100000, 0x956bac74, 2 | BRF_PRG | BRF_ESS }, //  9
 
-	{ "l1_mortal_kombat_3_u133_game_rom.u133",      0x100000, 0x79b94667, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 0) }, // 10 GFX
-	{ "l1_mortal_kombat_3_u132_game_rom.u132",      0x100000, 0x13e95228, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 1) }, // 11
-	{ "l1_mortal_kombat_3_u131_game_rom.u131",      0x100000, 0x41001e30, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 2) }, // 12
-	{ "l1_mortal_kombat_3_u130_game_rom.u130",      0x100000, 0x49379dd7, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 3) }, // 13
+	{ "l1_mortal_kombat_3_u133_game_rom.u133",      0x100000, 0x4ce4d39e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 0) }, // 10 GFX
+	{ "l1_mortal_kombat_3_u132_game_rom.u132",      0x100000, 0x70b1fce2, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 1) }, // 11
+	{ "l1_mortal_kombat_3_u131_game_rom.u131",      0x100000, 0xa284d274, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 2) }, // 12
+	{ "l1_mortal_kombat_3_u130_game_rom.u130",      0x100000, 0x2da68381, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 3) }, // 13
 
-	{ "l1_mortal_kombat_3_u129_game_rom.u129",      0x100000, 0xa8b41803, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 0) }, // 14
-	{ "l1_mortal_kombat_3_u128_game_rom.u128",      0x100000, 0xb410d72f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 1) }, // 15
-	{ "l1_mortal_kombat_3_u127_game_rom.u127",      0x100000, 0xbd985be7, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 2) }, // 16
-	{ "l1_mortal_kombat_3_u126_game_rom.u126",      0x100000, 0xe7c32cf4, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 3) }, // 17
+	{ "l1_mortal_kombat_3_u129_game_rom.u129",      0x100000, 0x00546553, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 0) }, // 14
+	{ "l1_mortal_kombat_3_u128_game_rom.u128",      0x100000, 0xf72ad73f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 1) }, // 15
+	{ "l1_mortal_kombat_3_u127_game_rom.u127",      0x100000, 0xeed980b1, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 2) }, // 16
+	{ "l1_mortal_kombat_3_u126_game_rom.u126",      0x100000, 0xdbadcb4d, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 3) }, // 17
 
-	{ "l1_mortal_kombat_3_u125_game_rom.u125",      0x100000, 0x9a52227e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 0) }, // 18
-	{ "l1_mortal_kombat_3_u124_game_rom.u124",      0x100000, 0x5c750ebc, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 1) }, // 19
-	{ "l1_mortal_kombat_3_u123_game_rom.u123",      0x100000, 0xf0ab88a8, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 2) }, // 20
-	{ "l1_mortal_kombat_3_u122_game_rom.u122",      0x100000, 0x9b87cdac, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 3) }, // 21
+	{ "l1_mortal_kombat_3_u125_game_rom.u125",      0x100000, 0xcaf34a60, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 0) }, // 18
+	{ "l1_mortal_kombat_3_u124_game_rom.u124",      0x100000, 0xa65beba3, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 1) }, // 19
+	{ "l1_mortal_kombat_3_u123_game_rom.u123",      0x100000, 0x9da1b843, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 2) }, // 20
+	{ "l1_mortal_kombat_3_u122_game_rom.u122",      0x100000, 0xd172a679, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 3) }, // 21
 
-	{ "umk-u121.bin",                               0x100000, 0xcc4b95db, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 0) }, // 22
-	{ "umk-u120.bin",                               0x100000, 0x1c8144cd, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 1) }, // 23
-	{ "umk-u119.bin",                               0x100000, 0x5f10c543, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 2) }, // 24
-	{ "umk-u118.bin",                               0x100000, 0xde0c4488, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 3) }, // 25
+	{ "umk-u121.bin",                               0x100000, 0xae9e1a97, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 0) }, // 22
+	{ "umk-u120.bin",                               0x100000, 0x6f5e5c09, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 1) }, // 23
+	{ "umk-u119.bin",                               0x100000, 0xaff43a85, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 2) }, // 24
+	{ "umk-u118.bin",                               0x100000, 0x2d20b512, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 3) }, // 25
 
-	{ "umk-u113.bin",                               0x100000, 0x99d74a1e, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 0) }, // 26
-	{ "umk-u112.bin",                               0x100000, 0xb5a46488, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 1) }, // 27
-	{ "umk-u111.bin",                               0x100000, 0xa87523c8, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 2) }, // 28
-	{ "umk-u110.bin",                               0x100000, 0x0038f205, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 3) }, // 29
+	{ "umk-u113.bin",                               0x100000, 0x283949ee, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 0) }, // 26
+	{ "umk-u112.bin",                               0x100000, 0x605b769b, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 1) }, // 27
+	{ "umk-u111.bin",                               0x100000, 0x5d732516, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 2) }, // 28
+	{ "umk-u110.bin",                               0x100000, 0x830e74eb, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 3) }, // 29
 
-	{ "mk3trlgy.u109",                              0x100000, 0xcba21901, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 0) }, // 30
-	{ "mk3trlgy.u108",                              0x100000, 0x3865b501, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 1) }, // 31
-	{ "mk3trlgy.u107",                              0x100000, 0xce026271, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 2) }, // 32
-	{ "mk3trlgy.u106",                              0x100000, 0x61b0e9da, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 3) }, // 33
+	{ "mk3trlgy.u109",                              0x100000, 0x9bb79bfb, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 0) }, // 30
+	{ "mk3trlgy.u108",                              0x100000, 0x5167657f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 1) }, // 31
+	{ "mk3trlgy.u107",                              0x100000, 0x828fea11, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 2) }, // 32
+	{ "mk3trlgy.u106",                              0x100000, 0x1cfdac6f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x18, 3) }, // 33
 
-	{ "mk3trlgy.u105",                              0x100000, 0xbd7b9467, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 0) }, // 34
-	{ "mk3trlgy.u104",                              0x100000, 0x5160673f, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 1) }, // 35
-	{ "mk3trlgy.u103",                              0x100000, 0x16b519a5, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 2) }, // 36
-	{ "mk3trlgy.u102",                              0x100000, 0x389e6c48, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 3) }, // 37
+	{ "mk3trlgy.u105",                              0x100000, 0x71badbf9, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 0) }, // 34
+	{ "mk3trlgy.u104",                              0x100000, 0x114f5103, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 1) }, // 35
+	{ "mk3trlgy.u103",                              0x100000, 0x12a10d35, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 2) }, // 36
+	{ "mk3trlgy.u102",                              0x100000, 0xc859b76b, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x1c, 3) }, // 37
 
-	{ "mk3trlgy.u117",                              0x100000, 0x685f439b, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 38
-	{ "mk3trlgy.u116",                              0x100000, 0xc01ad967, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 39
-	{ "mk3trlgy.u115",                              0x100000, 0x690c7ee9, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 40
-	{ "mk3trlgy.u114",                              0x100000, 0x03833589, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 41
+	{ "mk3trlgy.u117",                              0x100000, 0xa0401327, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 38
+	{ "mk3trlgy.u116",                              0x100000, 0x2b6bcb25, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 39
+	{ "mk3trlgy.u115",                              0x100000, 0x66765b17, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 40
+	{ "mk3trlgy.u114",                              0x100000, 0x431e24c8, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 41
 
 	{ "463_mk3_ultimate.u64",                       0x001009, 0x4f425218, 0 | BRF_OPT }, // 42 security PIC
 };
@@ -844,7 +907,7 @@ STD_ROM_FN(mk3trlgy)
 
 struct BurnDriver BurnDrvMk3trlgy = {
 	"mk3trlgy", "umk3", NULL, NULL, "2026",
-	"Mortal Kombat Trilogy (Hack, Backport RC2)\0", NULL, "Strygo", "MIDWAY Wolf-Unit",
+	"Mortal Kombat Trilogy (Hack, Backport RC3)\0", NULL, "Strygo", "MIDWAY Wolf-Unit",
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK, 2, HARDWARE_MIDWAY_WUNIT, GBF_VSFIGHT, 0,
 	NULL, mk3trlgyRomInfo, mk3trlgyRomName, NULL, NULL, NULL, NULL, Mk3InputInfo, Mk3DIPInfo,
@@ -1939,6 +2002,65 @@ struct BurnDriver BurnDrvNbamhtx = {
 	NULL, NULL, NULL, NULL,
 	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK, 4, HARDWARE_MIDWAY_WUNIT, GBF_SPORTSMISC, 0,
 	NULL, nbamhtxRomInfo, nbamhtxRomName, NULL, NULL, NULL, NULL, NbahangtInputInfo, NbahangtDIPInfo,
+	WolfUnitInit, WolfUnitExit, WolfUnitFrame, WolfUnitDraw, WolfUnitScan, &nWolfUnitRecalc, 0x8000,
+	WUNIT_SCREEN_WIDTH, WUNIT_SCREEN_HEIGHT, 4, 3
+};
+
+// NBA Super Maximum Hangtime (Legends hack 10/25/26)
+// Asure's NBA Hangtime Rebuild repo + Legends roster custom build
+// https://github.com/bradfordwcollins-afk/nba-hangtime-rebuild
+
+static struct BurnRomInfo nbamhtgRomDesc[] = {
+	{ "l1.03_maximum_hangtime_u54_l_version.u54",	0x080000, 0xdbcc8e6f, 1 | BRF_PRG | BRF_ESS }, //  0 TMS34010 CPU
+	{ "l1.03_maximum_hangtime_u63_l_version.u63",	0x080000, 0x47f7c236, 1 | BRF_PRG | BRF_ESS }, //  1
+
+	{ "l1.0_nba_hangtime_u_2_music_spch.u2",		0x100000, 0x3f0b0d0a, 2 | BRF_PRG | BRF_ESS }, //  2 DCS Sound Banks
+	{ "l1.0_nba_hangtime_u_3_music_spch.u3",		0x100000, 0xec1db988, 2 | BRF_PRG | BRF_ESS }, //  3
+	{ "l1.0_nba_hangtime_u_4_music_spch.u4",		0x100000, 0xc7f847a3, 2 | BRF_PRG | BRF_ESS }, //  4
+	{ "l1.0_nba_hangtime_u_5_music_spch.u5",		0x100000, 0xef19316a, 2 | BRF_PRG | BRF_ESS }, //  5
+
+	{ "l1.0_nba_hangtime_u_133_image_rom.u133",		0x100000, 0x3163feed, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 0) }, //  6 GFX Bank 0
+	{ "l1.0_nba_hangtime_u_132_image_rom.u132",		0x100000, 0x428eaf44, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 1) }, //  7
+	{ "l1.0_nba_hangtime_u_131_image_rom.u131",		0x100000, 0x5f7c5111, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 2) }, //  8
+	{ "l1.0_nba_hangtime_u_130_image_rom.u130",		0x100000, 0xc7c0c514, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x00, 3) }, //  9
+
+	{ "l1.0_nba_hangtime_u_129_image_rom.u129",		0x100000, 0xb3d0daa0, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 0) }, // 10 GFX Bank 1
+	{ "l1.0_nba_hangtime_u_128_image_rom.u128",		0x100000, 0x3704ee69, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 1) }, // 11
+	{ "l1.0_nba_hangtime_u_127_image_rom.u127",		0x100000, 0x4ea64d5a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 2) }, // 12
+	{ "l1.0_nba_hangtime_u_126_image_rom.u126",		0x100000, 0x0c5c19b7, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x04, 3) }, // 13
+
+	{ "l1.0_nba_hangtime_u_125_image_rom.u125",		0x100000, 0x46c43d67, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 0) }, // 14 GFX Bank 2
+	{ "l1.0_nba_hangtime_u_124_image_rom.u124",		0x100000, 0xed495156, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 1) }, // 15
+	{ "l1.0_nba_hangtime_u_123_image_rom.u123",		0x100000, 0xb48aa5da, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 2) }, // 16
+	{ "l1.0_nba_hangtime_u_122_image_rom.u122",		0x100000, 0xb18cd181, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x08, 3) }, // 17
+
+	{ "l1.0_nba_hangtime_u_121_image_rom.u121",		0x100000, 0x5acb267a, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 0) }, // 18 GFX Bank 3
+	{ "l1.0_nba_hangtime_u_120_image_rom.u120",		0x100000, 0x28e05f86, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 1) }, // 19
+	{ "l1.0_nba_hangtime_u_119_image_rom.u119",		0x100000, 0xb4f604ea, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 2) }, // 20
+	{ "l1.0_nba_hangtime_u_118_image_rom.u118",		0x100000, 0xa257b973, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x0c, 3) }, // 21
+
+	{ "l1.0_nba_hangtime_u_117_image_rom.u117",		0x100000, 0xe34414fd, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 0) }, // 22 GFX Bank 4 (Fixed from 0x0c)
+	{ "l1.0_nba_hangtime_u_116_image_rom.u116",		0x100000, 0x4b0fa680, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 1) }, // 23
+	{ "l1.0_nba_hangtime_u_115_image_rom.u115",		0x100000, 0x683e2598, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 2) }, // 24
+	{ "l1.0_nba_hangtime_u_114_image_rom.u114",		0x100000, 0xc1ea4408, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x10, 3) }, // 25
+	
+	{ "l1.0_nba_hangtime_u_113_image_rom.u113",		0x100000, 0xd712a779, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 0) }, // 26 GFX Bank 5
+	{ "l1.0_nba_hangtime_u_112_image_rom.u112",		0x100000, 0x644e1bca, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 1) }, // 27
+	{ "l1.0_nba_hangtime_u_111_image_rom.u111",		0x100000, 0x10d3b768, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 2) }, // 28
+	{ "l1.0_nba_hangtime_u_110_image_rom.u110",		0x100000, 0x8575aeb2, 3 | BRF_GRA | BRF_ESS | WUNIT_GFX(0x14, 3) }, // 29
+
+	{ "459_nba_hang_time_u64.u64",					0x002000, 0x0e642b39, 0 | BRF_OPT }, // 30 Security PIC
+};
+
+STD_ROM_PICK(nbamhtg)
+STD_ROM_FN(nbamhtg)
+
+struct BurnDriver BurnDrvNbamhtg = {
+	"nbamhtg", "nbahangt", NULL, NULL, "2026",
+	"NBA Super Maximum Hangtime (Legends hack 10/25/26)\0", NULL, "hack", "MIDWAY Wolf-Unit",
+	NULL, NULL, NULL, NULL,
+	BDF_GAME_WORKING | BDF_CLONE | BDF_HACK, 4, HARDWARE_MIDWAY_WUNIT, GBF_SPORTSMISC, 0,
+	NULL, nbamhtgRomInfo, nbamhtgRomName, NULL, NULL, NULL, NULL, NbahangtInputInfo, NbamhtgDIPInfo,
 	WolfUnitInit, WolfUnitExit, WolfUnitFrame, WolfUnitDraw, WolfUnitScan, &nWolfUnitRecalc, 0x8000,
 	WUNIT_SCREEN_WIDTH, WUNIT_SCREEN_HEIGHT, 4, 3
 };
